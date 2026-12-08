@@ -41,3 +41,12 @@ python train.py
 Dataset: Tiny Shakespeare text from the Karpathy char-rnn repository. If download fails, the training script uses a small fallback corpus. Use the dataset for learning and review its source terms before redistribution.
 
 No training metrics are prefilled or fabricated; the notebook prints metrics from the actual run.
+
+
+## Build and train your own model
+
+Use the new [Build Your Own AI Model Colab notebook](https://colab.research.google.com/github/pritpatel872008-byte/NovaHub-Million-Parameter-Model/blob/main/notebooks/NovaHub_Build_Your_Own_AI_Model.ipynb). It lets you upload your own PyTorch .py architecture, optionally upload your own .txt training corpus, validate the forward-pass output, train from scratch, generate sample text, and download a checkpoint.
+
+A starter architecture is available at [examples/custom_model_template.py](examples/custom_model_template.py). Your uploaded model should return logits shaped [batch, sequence, vocabulary] from forward(input_ids), and accept vocab_size and block_size in its constructor (or expose build_model(vocab_size, block_size)). Only upload Python files you wrote or have reviewed: executing a Python file can run arbitrary code.
+
+The new notebook does not automatically start training when opened. Select a runtime, run the cells, upload your model and dataset when prompted, then start the training cell.
