@@ -57,7 +57,7 @@ Free Colab GPU availability and session duration are not guaranteed. CPU mode is
 
 ## Train a custom model
 
-The custom notebook lets you upload a PyTorch `.py` architecture and optionally a `.txt` training corpus, validate the forward pass, train from scratch, generate sample text, and download a checkpoint.
+The custom notebook lets you upload a PyTorch `.py` architecture and optionally a `.txt` training corpus, validate the forward pass, train from scratch, generate sample text, and download a checkpoint. It automatically detects and records the uploaded model and dataset filenames. The checkpoint filename is based on the model file (for example, `MyModel.py` becomes `MyModel_checkpoint.pt`). If multiple `.py` or `.txt` files are uploaded, the notebook asks which file to use instead of silently selecting the first. It also asks before overwriting an existing checkpoint.
 
 Your uploaded model should return logits shaped `[batch, sequence, vocabulary]` from `forward(input_ids)`, and accept `vocab_size` and `block_size` in its constructor (or expose `build_model(vocab_size, block_size)`).
 
