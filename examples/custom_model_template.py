@@ -4,7 +4,7 @@ from torch import nn
 class CustomModel(nn.Module):
     """Starter GPT-style architecture for the Nova Hub upload-and-train notebook."""
     def __init__(self, vocab_size: int, block_size: int, n_embd: int = 128,
-                 n_heads: int = 4, n_layers: int = 4, dropout: float = 0.1):
+                 n_heads: int = 4, n_layers: int = 5, dropout: float = 0.1):
         super().__init__()
         if n_embd % n_heads != 0:
             raise ValueError("n_embd must be divisible by n_heads")
