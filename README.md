@@ -17,7 +17,7 @@ A beginner-friendly character-level, decoder-only Transformer (GPT-style) implem
 - Feed-forward width: 512
 - Character vocabulary: loaded from Tiny Shakespeare
 
-The notebook calculates the actual trainable parameter count after model creation. With a 65-character vocabulary, this configuration has **1,160,513 trainable parameters**. The exact count varies with vocabulary size.
+The notebook calculates the actual trainable parameter count after model creation. With a 65-character vocabulary, this configuration has **1,418,561 trainable parameters**. The exact count varies with vocabulary size.
 
 ## Open in Google Colab
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pritpatel872008-byte/NovaHub-Million-Parameter-Model/blob/main/notebooks/NovaHub_Million_Parameter_Model.ipynb)
